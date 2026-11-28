@@ -82,14 +82,7 @@ require('lazy').setup({
   require 'plugins.obsidian',
 
   -- ##### LLM related plugins #####
-  -- Copilot Plugins
-  -- require 'plugins.copilot',
 
-  -- Sidekick Plugin
-  require 'plugins.sidekick',
-
-  -- pi.dev plugin : https://github.com/pablopunk/pi.nvim
-  require 'plugins.pidev',
   -- Highlight todo, notes, etc in comments
   {
     'folke/todo-comments.nvim',

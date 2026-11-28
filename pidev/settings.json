@@ -1,11 +1,14 @@
 {
   "theme": "tokyonight-night",
-  "lastChangelogVersion": "1.5.0",
+  "lastChangelogVersion": "1.7.0",
   "defaultProvider": "google",
   "defaultModel": "gemini-3.1-flash-lite",
   "defaultThinkingLevel": "low",
   "packages": [
     "npm:@aliou/pi-guardrails"
   ],
-  "quietStartup": true
+  "quietStartup": true,
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@aliou/pi-guardrails\",\"scope\":\"user\"}": "0.24.0"
+  }
 }

@@ -156,7 +156,6 @@ return {
       ---@type table<string, vim.lsp.Config>
       local servers = {
         -- clangd = {},
-        -- copilot = {}, -- Official Copilot LSP: https://www.npmjs.com/package/@github/copilot-language-server
         gopls = {},
         ruff = {},
         terraformls = {},
