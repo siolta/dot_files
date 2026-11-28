@@ -1,4 +1,3 @@
--- [[ Configure and install plugins ]]
 --
 --  To check the current status of your plugins, run
 --    :Lazy
@@ -82,6 +81,8 @@ require('lazy').setup({
   require 'plugins.obsidian',
 
   -- ##### LLM related plugins #####
+  -- Pi.Dev integration: https://github.com/alex35mil/pi.nvim
+  -- require 'plugins.pi',
 
   -- Highlight todo, notes, etc in comments
   {
