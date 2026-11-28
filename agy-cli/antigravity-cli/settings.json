@@ -1,0 +1,9 @@
+{
+  "colorScheme": "tokyo night",
+  "editorMode": "vim",
+  "trustedWorkspaces": [
+    "/Users/sky/Code/dot_files",
+    "/Users/sky/Code/dot_files/home/dot-agents"
+  ],
+  "vimInsertFirst": true
+}
