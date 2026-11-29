@@ -13,7 +13,7 @@ When completing a task suggest ideas for a skill or agent that could be created 
 ## Environment
 - Running on macOS (Darwin/Apple Silicon).
 - For recursive content searches, use `/opt/homebrew/bin/rg` instead of `find`+`grep` combinations (`find . -exec grep`, `find | xargs grep`, etc.) — `rg` without `--pre` is auto-allowed by the bash guard; `find -exec` is not.
-- Use `/tmp/pi/<task-slug>/` for temporary files (e.g. `/tmp/claude/deploy-check/`). Never write to `/tmp` or `/tmp/claude` root directly. Write a `README.md` in the subdirectory naming the project and task it belongs to.
+- Use `/tmp/agents/<task-slug>/` for temporary files (e.g. `/tmp/agents/deploy-check/`). Never write to `/tmp` or `/tmp/agents` root directly. Write a `README.md` in the subdirectory naming the project and task it belongs to.
 - Shell tooling is BSD-based — use BSD-compatible syntax:
   - `sed -E` does **not** support `\b` word boundaries — use `[^a-zA-Z0-9_]` or restructure the pattern.
   - Prefer `grep -E` over `grep -P` (Perl regex not available in BSD grep).
