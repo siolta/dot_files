@@ -1,9 +1,11 @@
 {
   "colorScheme": "tokyo night",
   "editorMode": "vim",
+  "model": "Gemini 4 Carbon (Medium)",
   "trustedWorkspaces": [
     "/Users/sky/Code/dot_files",
-    "/Users/sky/Code/dot_files/home/dot-agents"
+    "/Users/sky/Code/dot_files/home/dot-agents",
+    "/Users/sky/Code"
   ],
   "vimInsertFirst": true
 }

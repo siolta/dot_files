@@ -8,7 +8,7 @@ When completing a task suggest ideas for a skill or agent that could be created 
 
 ## Writing style
 - Don't use emdashes
-- Prefer explanaitions and responses structured in ASD-STE100 style.  Best effort adherence to the standard is acceptable.
+- Prefer explanations and responses structured in ASD-STE100 style.  Best effort adherence to the standard is acceptable.
 
 ## Environment
 - Running on macOS (Darwin/Apple Silicon).
@@ -38,5 +38,3 @@ When completing a task suggest ideas for a skill or agent that could be created 
 
 ### GitHub
 - Local repositories live in ~/Code/<project> folders
-
-@RTK.md
