@@ -49,3 +49,6 @@ xdg-config/tmux/plugins/
 ################
 auth.json
 
+# Skill Lock file #
+################
+.skill-lock.json
