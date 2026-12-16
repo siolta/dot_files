@@ -1,6 +1,6 @@
 {
   "theme": "tokyonight-night",
-  "lastChangelogVersion": "1.7.0",
+  "lastChangelogVersion": "1.10.0",
   "defaultProvider": "google",
   "defaultModel": "gemini-flash-lite-latest",
   "defaultThinkingLevel": "low",
@@ -10,6 +10,6 @@
   ],
   "quietStartup": true,
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@aliou/pi-guardrails\",\"scope\":\"user\"}": "0.24.0"
+    "{\"source\":\"npm:@aliou/pi-guardrails\",\"scope\":\"user\"}": "0.24.1"
   }
 }
